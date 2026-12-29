@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ed">
+  <meta name="description" content="Una invitación especial para celebrar juntos.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Una invitación especial">
+  <meta property="og:description" content="Nos encantará compartir este día contigo.">
+  <title>Una invitación especial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link id="googleFonts" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="intro" id="intro" aria-label="Invitación cerrada">
+    <div class="intro-glow" aria-hidden="true"></div><div class="sparkles" aria-hidden="true"></div>
+    <div class="envelope-scene" aria-hidden="true">
+      <div class="envelope-shadow"></div>
+      <div class="invite-card"><span class="card-monogram" data-monogram></span><span class="card-line"></span><span class="card-title" data-card-title></span><span class="card-date" data-date-short></span><span class="card-flower" data-decoration="flower">✿</span></div>
+      <div class="envelope"><div class="envelope-back"></div><div class="envelope-paper"></div><div class="envelope-flap"></div><div class="envelope-front"></div><div class="wax-seal"><span data-monogram></span></div></div>
+    </div>
+    <div class="intro-copy"><p class="eyebrow" data-intro-eyebrow></p><h1><span data-name-one></span> <i data-name-connector>&amp;</i> <span data-name-two-wrap><span data-name-two></span></span></h1><p class="intro-date" data-date-long></p><button class="open-button" id="openInvitation" type="button"><span class="button-icon" aria-hidden="true">✧</span><span data-open-label></span><span class="button-arrow" aria-hidden="true">↗</span></button></div>
+    <p class="intro-foot" data-intro-footer></p>
+  </div>
+
+  <main id="invitation" class="invitation" aria-label="Invitación del evento" aria-hidden="true" inert tabindex="-1">
+    <header class="topbar"><a class="brand" href="#portada" aria-label="Volver a portada"><span data-monogram></span><small data-event-type></small></a><nav class="desktop-nav" aria-label="Navegación principal"><a href="#historia" data-nav-story>Nuestra historia</a><a href="#detalles">El evento</a><a href="#galeria" data-nav-gallery>Galería</a><a href="#asistencia">RSVP</a></nav><button class="sound-toggle" id="soundToggle" type="button" aria-label="Activar música" aria-pressed="false"><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="sound-label">Música</span></button></header>
+    <section class="hero" id="portada"><div class="hero-photo" role="img" data-hero-alt></div><div class="hero-shade"></div><div class="hero-content reveal"><p class="eyebrow light" data-hero-eyebrow></p><h2><span data-name-one></span><em data-name-connector>&amp;</em><span data-name-two-wrap><span data-name-two></span></span></h2><div class="hero-rule" aria-hidden="true"><span></span> <i data-decoration="heroMark">✧</i> <span></span></div><p class="hero-date" data-date-long></p><a href="#detalles" class="scroll-cue" aria-label="Descubrir la invitación"><span></span></a></div><div class="hero-caption" data-hero-caption></div></section>
+    <section class="welcome section-pad" data-section="welcome"><div class="section-mark" data-decoration="sectionMark" aria-hidden="true">✳</div><p class="eyebrow" data-welcome-eyebrow></p><h2><span data-welcome-title></span><br><em data-welcome-emphasis></em></h2><p class="body-copy" data-welcome-copy></p><div class="welcome-signature"><span data-name-one></span><i data-name-connector>&amp;</i><span data-name-two-wrap><span data-name-two></span></span></div><div class="people-roles" data-section="peopleRoles" data-people-roles></div></section>
+    <section class="countdown-section section-pad" data-section="countdown"><div class="countdown-art" aria-hidden="true">✧</div><p class="eyebrow light" data-countdown-eyebrow></p><h2 data-countdown-title></h2><div class="countdown" id="countdown" aria-label="Cuenta regresiva"><div><strong id="days">00</strong><span>DÍAS</span></div><b aria-hidden="true">:</b><div><strong id="hours">00</strong><span>HORAS</span></div><b aria-hidden="true">:</b><div><strong id="minutes">00</strong><span>MINUTOS</span></div><b aria-hidden="true">:</b><div><strong id="seconds">00</strong><span>SEGUNDOS</span></div></div><p class="countdown-message" id="countdownMessage" aria-live="polite"></p></section>
+    <section class="story section-pad" id="historia" data-section="story"><div class="story-photo" role="img" data-story-alt></div><div class="story-copy reveal"><p class="eyebrow" data-story-eyebrow></p><h2><span data-story-title></span><br><em data-story-emphasis></em></h2><span class="thin-rule" aria-hidden="true"></span><p class="body-copy" data-story></p><p class="story-sign" data-story-sign></p></div></section>
+    <section class="details section-pad" id="detalles" data-section="details"><div class="details-head"><p class="eyebrow" data-details-eyebrow></p><h2><span data-details-title></span><br><em data-details-emphasis></em></h2></div><div class="detail-grid schedule-grid" id="schedule" data-section="schedule"></div><div class="dress-code" data-section="dressCode"><span class="dress-icon" aria-hidden="true">✦</span><div><p class="eyebrow" data-dress-label></p><h3 data-dress-code></h3><p data-dress-note></p></div></div><div class="additional-info" id="additionalInfo" data-section="additionalInfo"></div><button class="calendar-button" id="calendarButton" type="button"><span data-calendar-label></span> <span aria-hidden="true">＋</span></button></section>
+    <section class="gallery-section section-pad" id="galeria" data-section="gallery"><p class="eyebrow" data-gallery-eyebrow></p><h2><span data-gallery-title></span> <em data-gallery-emphasis></em></h2><div class="gallery" id="gallery"></div><p class="gallery-note" data-gallery-note></p></section>
+    <section class="gifts section-pad" data-section="gifts"><span class="gift-icon" aria-hidden="true">♢</span><p class="eyebrow" data-gifts-eyebrow></p><h2><span data-gifts-title></span><br><em data-gifts-emphasis></em></h2><p class="body-copy" data-gifts-copy></p><a class="gift-link" data-gift-link href="#" target="_blank" rel="noopener noreferrer"><span data-gift-label></span> <span aria-hidden="true">↗</span></a></section>
+    <section class="rsvp" id="asistencia" data-section="rsvp"><div class="rsvp-image" role="img" data-rsvp-alt></div><div class="rsvp-content reveal"><p class="eyebrow light" data-rsvp-eyebrow></p><h2><span data-rsvp-title></span><br><em data-rsvp-emphasis></em></h2><p class="rsvp-deadline-line"><span data-rsvp-deadline-label></span> <strong data-rsvp-deadline></strong>.</p><form class="rsvp-form" id="rsvpForm"><label for="guestName"><span data-rsvp-name-label></span> <span aria-hidden="true">*</span></label><input id="guestName" name="guestName" type="text" autocomplete="name" maxlength="100" required><label for="attendance" data-rsvp-attendance-label></label><select id="attendance" name="attendance" required><option value="" selected disabled data-rsvp-select-placeholder></option><option value="yes" data-rsvp-yes></option><option value="no" data-rsvp-no></option></select><div class="guest-count-wrap" id="guestCountWrap"><label for="guestCount" data-rsvp-guests-label></label><select id="guestCount" name="guestCount"></select></div><label for="guestMessage" data-rsvp-message-label></label><textarea id="guestMessage" name="guestMessage" rows="3" maxlength="500"></textarea><button class="rsvp-button" type="submit"><span data-rsvp-button></span> <span aria-hidden="true">↗</span></button><p class="rsvp-note" data-rsvp-note></p><p class="form-status" id="rsvpStatus" role="status" aria-live="polite"></p></form></div></section>
+    <section class="extra-section section-pad" id="extraSection" data-section="extra"><p class="eyebrow" data-extra-eyebrow></p><h2 data-extra-title></h2><div id="extraContent"></div></section>
+    <footer class="footer"><div class="footer-flower" data-decoration="flower" aria-hidden="true">✿</div><p class="eyebrow" data-footer-eyebrow></p><h2><span data-name-one></span> <em data-name-connector>&amp;</em> <span data-name-two-wrap><span data-name-two></span></span></h2><p data-date-long></p><button id="shareButton" class="share-button" type="button"><span data-share-label></span> <span aria-hidden="true">↗</span></button><small><span data-footer-credit></span> · <span data-year></span></small></footer>
+  </main>
+  <nav class="mobile-nav" aria-label="Navegación rápida"><a href="#historia" data-mobile-story aria-label="Nuestra historia">♡</a><a href="#detalles" aria-label="Detalles del evento">✧</a><a href="#galeria" data-mobile-gallery aria-label="Galería">▧</a><a href="#asistencia" aria-label="Confirmar asistencia">✓</a></nav>
+  <dialog class="lightbox" id="lightbox" aria-label="Galería de fotografías"><button class="lightbox-close" type="button" aria-label="Cerrar galería">×</button><button class="lightbox-prev" type="button" aria-label="Foto anterior">‹</button><img alt=""><button class="lightbox-next" type="button" aria-label="Foto siguiente">›</button><p class="lightbox-count"></p></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
