@@ -95,7 +95,7 @@ function createPreset(data) {
     rsvp: {
       enabled: true,
       deadline: data.rsvpDeadline || "2027-12-01",
-      phone: "",
+      phone: "50765709073",
       maxGuests: data.maxGuests ?? 0,
       messages: data.rsvpMessages || {}
     },
