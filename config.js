@@ -103,7 +103,7 @@ function createPreset(data) {
     media: {
       images: data.images || {},
       gallery: data.gallery || [],
-      music: { mode: "synth", file: "assets/music/tu-cancion.mp3", volume: 0.16 }
+      music: { mode: "file", file: "assets/music/audio1.mp3", volume: 0.16 }
     },
     appearance: {
       colors: data.colors,
@@ -199,7 +199,12 @@ window.INVITATION_PRESETS = {
     dressCode: { title: "Formal", note: "Indicaciones de vestimenta demostrativas." },
     additionalInfo: [{ title: "Recepción", text: "Añade aquí detalles para las personas invitadas." }],
     maxGuests: 2, giftsEnabled: true,
-    colors: { ink: "#35253f", gold: "#c5a0d0", cream: "#fbf5fc", blush: "#efe0f1", deep: "#392945" },
+    images: {
+      hero: { src: "assets/images/portada.jpeg", alt: "Fotografía de portada de la quinceañera" },
+      story: { src: "assets/images/historia.jpeg", alt: "Fotografía de la historia de la quinceañera" },
+      rsvp: {src: "assets/images/rsvp.jpeg", alta: "Fotografia del rsvp"}
+    },
+    colors: { ink: "#030303", gold: "#c5a0d0", cream: "#fbf5fc", blush: "#efe0f1", deep: "#392945" },
     rsvpMessages: { yes: "Hola, soy {guestName}. Confirmo mi asistencia a {event} de {people}. Acompañantes: {guests}.", no: "Hola, soy {guestName}. No podré asistir a {event} de {people}." }
   }),
 
