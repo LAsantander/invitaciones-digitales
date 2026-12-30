@@ -581,6 +581,315 @@ body[data-template="royal-xv"] .xv-opening-burst i {
   18% { opacity: 1; }
   100% { opacity: 0; transform: translate3d(var(--xv-burst-x),var(--xv-burst-y),0) scale(.2); }
 }
+
+/* LUXURY XV interior: controles visibles, fondos oscuros y brillo ambiental. */
+body[data-template="royal-xv"] .invitation {
+  --xv-black: #090909;
+  --xv-charcoal: #171717;
+  --xv-gold: #D4AF37;
+  --xv-champagne: #F2D98B;
+  --xv-warm-white: #FFF9ED;
+  background: #090909;
+  color: #FFF9ED;
+}
+body[data-template="royal-xv"] .topbar {
+  border-bottom-color: rgba(212,175,55,.28);
+  background: rgba(9,9,9,.94);
+  box-shadow: 0 8px 28px rgba(0,0,0,.2);
+}
+body[data-template="royal-xv"] .brand span { color: #FFF9ED; }
+body[data-template="royal-xv"] .brand small,
+body[data-template="royal-xv"] .desktop-nav a { color: rgba(255,249,237,.72); }
+body[data-template="royal-xv"] .desktop-nav a:hover,
+body[data-template="royal-xv"] .desktop-nav a:focus-visible { color: #F2D98B; }
+body[data-template="royal-xv"] .sound-toggle {
+  min-height: 42px;
+  padding: 8px 14px;
+  border: 1px solid rgba(212,175,55,.78);
+  border-radius: 999px;
+  background: linear-gradient(135deg,#F2D98B,#D4AF37 62%,#b58c24);
+  box-shadow: 0 4px 14px rgba(212,175,55,.12);
+  color: #171717;
+  font-size: 10px;
+  font-weight: 600;
+  transition: transform .22s var(--ease),box-shadow .22s var(--ease),filter .22s;
+}
+body[data-template="royal-xv"] .sound-toggle:hover { transform: translateY(-1px); box-shadow: 0 7px 18px rgba(212,175,55,.2); filter: brightness(1.04); }
+body[data-template="royal-xv"] .sound-bars i { background: #171717; }
+body[data-template="royal-xv"] .welcome,
+body[data-template="royal-xv"] .countdown-section,
+body[data-template="royal-xv"] .story,
+body[data-template="royal-xv"] .details,
+body[data-template="royal-xv"] .gallery-section,
+body[data-template="royal-xv"] .gifts,
+body[data-template="royal-xv"] .rsvp,
+body[data-template="royal-xv"] .footer {
+  position: relative;
+  isolation: isolate;
+  border-color: rgba(212,175,55,.18);
+  background-color: #090909;
+}
+body[data-template="royal-xv"] .welcome,
+body[data-template="royal-xv"] .gallery-section,
+body[data-template="royal-xv"] .footer {
+  background-image: radial-gradient(ellipse at 50% 0,rgba(212,175,55,.075),transparent 58%),linear-gradient(180deg,#090909,#111 52%,#090909);
+}
+body[data-template="royal-xv"] .countdown-section,
+body[data-template="royal-xv"] .details,
+body[data-template="royal-xv"] .gifts {
+  background-image: radial-gradient(ellipse at 50% 35%,rgba(212,175,55,.095),transparent 52%),linear-gradient(145deg,#171717,#0b0b0b 62%,#171717);
+}
+body[data-template="royal-xv"] .story {
+  background-image: radial-gradient(ellipse at 88% 48%,rgba(212,175,55,.06),transparent 48%),linear-gradient(145deg,#0b0b0b,#111);
+}
+body[data-template="royal-xv"] .welcome::before,
+body[data-template="royal-xv"] .countdown-section::before,
+body[data-template="royal-xv"] .story::before,
+body[data-template="royal-xv"] .details::before,
+body[data-template="royal-xv"] .gallery-section::before,
+body[data-template="royal-xv"] .gifts::before,
+body[data-template="royal-xv"] .rsvp::before,
+body[data-template="royal-xv"] .footer::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 9% 21%,rgba(242,217,139,.62) 0 1px,transparent 2px),
+    radial-gradient(circle at 82% 29%,rgba(212,175,55,.52) 0 1px,transparent 2px),
+    radial-gradient(circle at 68% 76%,rgba(242,217,139,.4) 0 1px,transparent 2px),
+    radial-gradient(circle at 31% 88%,rgba(212,175,55,.42) 0 1px,transparent 2px);
+  content: '';
+  opacity: .22;
+  pointer-events: none;
+  animation: xv-interior-dust 10s ease-in-out infinite alternate;
+  will-change: transform,opacity;
+}
+body[data-template="royal-xv"] .welcome > *,
+body[data-template="royal-xv"] .countdown-section > *,
+body[data-template="royal-xv"] .story > *,
+body[data-template="royal-xv"] .details > *,
+body[data-template="royal-xv"] .gallery-section > *,
+body[data-template="royal-xv"] .gifts > *,
+body[data-template="royal-xv"] .rsvp > *,
+body[data-template="royal-xv"] .footer > * { z-index: 1; }
+body[data-template="royal-xv"] .welcome h2,
+body[data-template="royal-xv"] .countdown-section h2,
+body[data-template="royal-xv"] .story-copy h2,
+body[data-template="royal-xv"] .details-head h2,
+body[data-template="royal-xv"] .gallery-section h2,
+body[data-template="royal-xv"] .gifts h2,
+body[data-template="royal-xv"] .rsvp h2,
+body[data-template="royal-xv"] .footer h2 { color: #FFF9ED; }
+body[data-template="royal-xv"] .welcome h2 em,
+body[data-template="royal-xv"] .story-copy h2 em,
+body[data-template="royal-xv"] .details-head h2 em,
+body[data-template="royal-xv"] .gallery-section h2 em,
+body[data-template="royal-xv"] .gifts h2 em,
+body[data-template="royal-xv"] .rsvp h2 em,
+body[data-template="royal-xv"] .footer h2 em { color: #D4AF37; }
+body[data-template="royal-xv"] .eyebrow,
+body[data-template="royal-xv"] .countdown span,
+body[data-template="royal-xv"] .countdown > b,
+body[data-template="royal-xv"] .countdown-message,
+body[data-template="royal-xv"] .section-mark,
+body[data-template="royal-xv"] .thin-rule,
+body[data-template="royal-xv"] .detail-icon,
+body[data-template="royal-xv"] .dress-icon,
+body[data-template="royal-xv"] .gift-icon { color: #F2D98B; }
+body[data-template="royal-xv"] .body-copy,
+body[data-template="royal-xv"] .gallery-note,
+body[data-template="royal-xv"] .story-sign,
+body[data-template="royal-xv"] .dress-code p:last-child,
+body[data-template="royal-xv"] .detail-card p:not(.eyebrow),
+body[data-template="royal-xv"] .additional-info article p,
+body[data-template="royal-xv"] #extraContent article p,
+body[data-template="royal-xv"] .footer > p:not(.eyebrow) { color: rgba(255,249,237,.72); }
+body[data-template="royal-xv"] .countdown > div {
+  min-width: clamp(62px,9vw,92px);
+  padding: 13px 10px;
+  border: 1px solid rgba(212,175,55,.25);
+  border-radius: 4px;
+  background: linear-gradient(145deg,rgba(255,249,237,.045),rgba(212,175,55,.035));
+  box-shadow: inset 0 1px rgba(255,249,237,.035),0 8px 24px rgba(0,0,0,.16);
+}
+body[data-template="royal-xv"] .countdown strong { color: #FFF9ED; text-shadow: 0 0 18px rgba(212,175,55,.18); }
+body[data-template="royal-xv"] .story-photo {
+  border: 1px solid rgba(212,175,55,.55);
+  box-shadow: 0 20px 50px rgba(0,0,0,.42),0 0 28px rgba(212,175,55,.08);
+  transition: transform .55s var(--ease),box-shadow .55s var(--ease);
+}
+body[data-template="royal-xv"] .story-photo::after { inset: 13px; border-color: rgba(242,217,139,.52); }
+body[data-template="royal-xv"] .story-photo:hover { transform: perspective(1000px) rotateY(-1.2deg) scale(1.012); box-shadow: 0 25px 58px rgba(0,0,0,.5),0 0 34px rgba(212,175,55,.14); }
+body[data-template="royal-xv"] .schedule-card,
+body[data-template="royal-xv"] .people-role,
+body[data-template="royal-xv"] .additional-info article,
+body[data-template="royal-xv"] #extraContent article {
+  border: 1px solid rgba(212,175,55,.3);
+  border-radius: 6px;
+  background: linear-gradient(145deg,rgba(36,34,29,.96),rgba(20,20,20,.98));
+  box-shadow: 0 12px 30px rgba(0,0,0,.23),inset 0 1px rgba(255,249,237,.045);
+  transition: transform .32s var(--ease),border-color .32s,box-shadow .32s;
+}
+body[data-template="royal-xv"] .schedule-card:hover,
+body[data-template="royal-xv"] .people-role:hover,
+body[data-template="royal-xv"] .additional-info article:hover,
+body[data-template="royal-xv"] #extraContent article:hover {
+  transform: translateY(-4px);
+  border-color: rgba(242,217,139,.62);
+  box-shadow: 0 17px 34px rgba(0,0,0,.32),0 0 20px rgba(212,175,55,.08);
+}
+body[data-template="royal-xv"] .schedule-card h3,
+body[data-template="royal-xv"] .people-role strong,
+body[data-template="royal-xv"] .dress-code h3,
+body[data-template="royal-xv"] .additional-info article strong,
+body[data-template="royal-xv"] #extraContent article strong { color: #FFF9ED; }
+body[data-template="royal-xv"] .people-role span { color: rgba(242,217,139,.8); }
+body[data-template="royal-xv"] .dress-code {
+  border: 1px solid rgba(212,175,55,.32);
+  border-radius: 6px;
+  background: linear-gradient(145deg,rgba(36,34,29,.75),rgba(20,20,20,.9));
+  box-shadow: 0 10px 25px rgba(0,0,0,.16);
+}
+body[data-template="royal-xv"] .text-link,
+body[data-template="royal-xv"] .gift-link,
+body[data-template="royal-xv"] .calendar-button,
+body[data-template="royal-xv"] .rsvp-button,
+body[data-template="royal-xv"] .share-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 13px 21px;
+  border: 1px solid #F2D98B;
+  border-radius: 999px;
+  background: linear-gradient(135deg,#F2D98B 0%,#D4AF37 58%,#b58c24 100%);
+  box-shadow: 0 7px 20px rgba(212,175,55,.16),inset 0 1px rgba(255,249,237,.55);
+  color: #171717;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .35px;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .22s var(--ease),box-shadow .22s var(--ease),filter .22s;
+}
+body[data-template="royal-xv"] .text-link { margin-top: 15px; padding: 11px 17px; font-size: 10px; }
+body[data-template="royal-xv"] .gift-link { margin-top: 22px; }
+body[data-template="royal-xv"] .share-button { margin: 13px 0 35px; }
+body[data-template="royal-xv"] .calendar-button { margin-top: 2px; }
+body[data-template="royal-xv"] .text-link:hover,
+body[data-template="royal-xv"] .gift-link:hover,
+body[data-template="royal-xv"] .calendar-button:hover:not(:disabled),
+body[data-template="royal-xv"] .rsvp-button:hover,
+body[data-template="royal-xv"] .share-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 11px 26px rgba(212,175,55,.24),inset 0 1px rgba(255,249,237,.72);
+  filter: brightness(1.06) saturate(1.04);
+}
+body[data-template="royal-xv"] .text-link:active,
+body[data-template="royal-xv"] .gift-link:active,
+body[data-template="royal-xv"] .calendar-button:active:not(:disabled),
+body[data-template="royal-xv"] .rsvp-button:active,
+body[data-template="royal-xv"] .share-button:active { transform: translateY(0) scale(.98); }
+body[data-template="royal-xv"] .text-link:focus-visible,
+body[data-template="royal-xv"] .gift-link:focus-visible,
+body[data-template="royal-xv"] .calendar-button:focus-visible,
+body[data-template="royal-xv"] .rsvp-button:focus-visible,
+body[data-template="royal-xv"] .share-button:focus-visible,
+body[data-template="royal-xv"] .sound-toggle:focus-visible {
+  outline: 2px solid #FFF9ED;
+  outline-offset: 4px;
+}
+body[data-template="royal-xv"] .calendar-button:disabled { opacity: .48; box-shadow: none; cursor: not-allowed; filter: saturate(.45); }
+body[data-template="royal-xv"] .calendar-button span,
+body[data-template="royal-xv"] .gift-link span,
+body[data-template="royal-xv"] .share-button span,
+body[data-template="royal-xv"] .rsvp-button span { color: #171717; }
+body[data-template="royal-xv"] .rsvp::after {
+  background: radial-gradient(ellipse at 50% 32%,rgba(212,175,55,.12),transparent 47%),linear-gradient(90deg,rgba(9,9,9,.92),rgba(9,9,9,.68));
+}
+body[data-template="royal-xv"] .rsvp h2 em,
+body[data-template="royal-xv"] .rsvp-content strong { color: #F2D98B; }
+body[data-template="royal-xv"] .rsvp-form input,
+body[data-template="royal-xv"] .rsvp-form select,
+body[data-template="royal-xv"] .rsvp-form textarea {
+  border-color: rgba(242,217,139,.4);
+  border-radius: 4px;
+  background: rgba(9,9,9,.72);
+  color: #FFF9ED;
+}
+body[data-template="royal-xv"] .rsvp-form input:focus,
+body[data-template="royal-xv"] .rsvp-form select:focus,
+body[data-template="royal-xv"] .rsvp-form textarea:focus { border-color: #F2D98B; box-shadow: 0 0 0 3px rgba(212,175,55,.13); }
+body[data-template="royal-xv"] .rsvp-form select option { background: #171717; color: #FFF9ED; }
+body[data-template="royal-xv"] .rsvp-form .rsvp-note,
+body[data-template="royal-xv"] .form-status { color: rgba(242,217,139,.82); }
+body[data-template="royal-xv"] .gallery-item {
+  border: 1px solid rgba(212,175,55,.45);
+  border-radius: 4px;
+  box-shadow: 0 12px 28px rgba(0,0,0,.28);
+  transition: transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s;
+}
+body[data-template="royal-xv"] .gallery-item:hover {
+  transform: translateY(-3px);
+  border-color: #F2D98B;
+  box-shadow: 0 17px 34px rgba(0,0,0,.36),0 0 19px rgba(212,175,55,.12);
+}
+body[data-template="royal-xv"] .gallery-item:focus-visible { outline: 2px solid #F2D98B; outline-offset: 3px; }
+body[data-template="royal-xv"] .lightbox { border: 1px solid rgba(212,175,55,.52); background: #090909; }
+body[data-template="royal-xv"] .lightbox button {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  border: 1px solid rgba(242,217,139,.62);
+  border-radius: 50%;
+  background: rgba(23,23,23,.9);
+  color: #F2D98B;
+  font-size: 24px;
+}
+body[data-template="royal-xv"] .lightbox button:hover { background: #D4AF37; color: #171717; }
+body[data-template="royal-xv"] .mobile-nav {
+  gap: 3px;
+  padding: 5px 7px;
+  border-color: rgba(212,175,55,.58);
+  background: rgba(23,23,23,.96);
+  box-shadow: 0 8px 26px rgba(0,0,0,.4),0 0 20px rgba(212,175,55,.1);
+}
+body[data-template="royal-xv"] .mobile-nav a {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#F2D98B,#D4AF37 65%,#b58c24);
+  color: #171717;
+  font-size: 17px;
+  transition: transform .2s var(--ease),filter .2s;
+}
+body[data-template="royal-xv"] .mobile-nav a:hover { transform: translateY(-2px); filter: brightness(1.07); }
+body[data-template="royal-xv"] .footer > small { border-color: rgba(212,175,55,.24); color: rgba(255,249,237,.55); }
+body[data-template="royal-xv"] .footer-flower,
+body[data-template="royal-xv"] .gift-icon,
+body[data-template="royal-xv"] .section-mark { animation: xv-ornament-glow 5s ease-in-out infinite; }
+body[data-template="royal-xv"] .reveal {
+  transform: translateY(20px) scale(.99);
+  opacity: 0;
+  transition: opacity .72s var(--ease),transform .72s var(--ease);
+}
+body[data-template="royal-xv"] .reveal.visible { transform: none; opacity: 1; }
+body[data-template="royal-xv"] .schedule-card.reveal:nth-child(2),
+body[data-template="royal-xv"] .additional-info > article.reveal:nth-child(2) { transition-delay: .1s; }
+body[data-template="royal-xv"] .schedule-card.reveal:nth-child(3),
+body[data-template="royal-xv"] .additional-info > article.reveal:nth-child(3) { transition-delay: .18s; }
+@keyframes xv-interior-dust {
+  0% { opacity: .16; transform: translate3d(0,0,0); }
+  100% { opacity: .32; transform: translate3d(0,-5px,0); }
+}
+@keyframes xv-ornament-glow {
+  0%,100% { opacity: .78; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(-2px); }
+}
 body[data-template="festive-birthday"] .intro::before { inset: 6%; border: 2px dashed color-mix(in srgb,var(--gold) 45%,transparent); }
 body[data-template="festive-birthday"] .invite-card,
 body[data-template="festive-birthday"] .schedule-card,
@@ -658,6 +967,22 @@ body[data-template="modern-graduation"] .countdown-section { background: linear-
   body[data-template="royal-xv"] .open-button { min-height: 45px; padding: 12px 18px; }
   body[data-template="royal-xv"] .intro-foot { right: 18px; bottom: 4.5%; left: 18px; font-size: 14px; text-align: center; }
   body[data-template="royal-xv"] .hero h2 { font-size: clamp(52px,12.5vw,82px); }
+  body[data-template="royal-xv"] .topbar { height: 64px; padding-right: 14px; padding-left: 14px; }
+  body[data-template="royal-xv"] .sound-toggle { min-height: 44px; padding-right: 11px; padding-left: 11px; }
+  body[data-template="royal-xv"] .countdown { gap: 5px; }
+  body[data-template="royal-xv"] .countdown > div { min-width: 0; flex: 1; padding: 11px 3px; }
+  body[data-template="royal-xv"] .countdown strong { font-size: clamp(29px,9vw,39px); }
+  body[data-template="royal-xv"] .countdown span { font-size: 6px; letter-spacing: .75px; }
+  body[data-template="royal-xv"] .text-link { min-height: 44px; padding: 10px 14px; font-size: 9px; }
+  body[data-template="royal-xv"] .gift-link,
+  body[data-template="royal-xv"] .calendar-button,
+  body[data-template="royal-xv"] .rsvp-button,
+  body[data-template="royal-xv"] .share-button { min-height: 48px; max-width: 100%; padding: 13px 18px; font-size: 11px; }
+  body[data-template="royal-xv"] .calendar-button,
+  body[data-template="royal-xv"] .rsvp-button { width: 100%; }
+  body[data-template="royal-xv"] .schedule-card .text-link { width: 100%; }
+  body[data-template="royal-xv"] .mobile-nav { gap: 2px; }
+  body[data-template="royal-xv"] .mobile-nav a { width: 44px; height: 44px; }
   body[data-template="royal-xv"] #intro.is-opening .invite-card { transform: translateY(-132px) rotate(-1deg); }
 }
 @media (max-height: 680px) {
@@ -674,4 +999,5 @@ body[data-template="modern-graduation"] .countdown-section { background: linear-
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { transform: none; opacity: 1; }
   .sparkles { display: none; }
+  body[data-template="royal-xv"] .reveal { transform: none; opacity: 1; transition: none; transition-delay: 0s !important; }
 }

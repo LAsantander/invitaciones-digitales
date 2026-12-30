@@ -572,6 +572,10 @@
       if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
     }), { threshold: 0.13 })
     : null;
+  if (cfg.template === 'royal-xv') {
+    $$('.welcome, .countdown-section, .story, .details, .schedule-card, .dress-code, .additional-info > article, .gallery-section, .gifts, .rsvp, .footer')
+      .forEach(element => element.classList.add('reveal'));
+  }
   $$('.reveal').forEach(element => observer ? observer.observe(element) : element.classList.add('visible'));
   const sparkleContainer = $('.sparkles');
   const isLuxuryXv = cfg.template === 'royal-xv';
