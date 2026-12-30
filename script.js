@@ -310,8 +310,50 @@
   // Sobre y reproducción de audio solo tras una acción explícita del invitado
   const intro = $('#intro');
   const invitation = $('#invitation');
-  $('#openInvitation').addEventListener('click', () => {
+  const openButton = $('#openInvitation');
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function triggerXvOpeningEffects() {
+    const bounds = openButton.getBoundingClientRect();
+    const centerX = bounds.left + bounds.width / 2;
+    const centerY = bounds.top + bounds.height / 2;
+    const wave = document.createElement('span');
+    wave.className = 'xv-opening-wave';
+    wave.setAttribute('aria-hidden', 'true');
+    wave.style.left = `${centerX}px`;
+    wave.style.top = `${centerY}px`;
+    intro.append(wave);
+
+    const burst = document.createElement('span');
+    burst.className = 'xv-opening-burst';
+    burst.setAttribute('aria-hidden', 'true');
+    burst.style.left = `${centerX}px`;
+    burst.style.top = `${centerY}px`;
+    for (let index = 0; index < 14; index++) {
+      const particle = document.createElement('i');
+      const angle = (Math.PI * 2 * index) / 14 + Math.random() * .32;
+      const distance = 55 + Math.random() * 115;
+      particle.style.setProperty('--xv-burst-x', `${Math.cos(angle) * distance}px`);
+      particle.style.setProperty('--xv-burst-y', `${Math.sin(angle) * distance}px`);
+      particle.style.animationDelay = `${Math.random() * .12}s`;
+      burst.append(particle);
+    }
+    intro.append(burst);
+    openButton.classList.add('xv-igniting');
+    intro.classList.add('xv-magic-opening');
+    window.setTimeout(() => {
+      wave.remove();
+      burst.remove();
+      openButton.classList.remove('xv-igniting');
+      intro.classList.remove('xv-magic-opening');
+    }, 1450);
+  }
+
+  openButton.addEventListener('click', () => {
     if (intro.classList.contains('is-opening')) return;
+    if (cfg.template === 'royal-xv' && cfg.decorations?.sparkles !== false && !prefersReducedMotion) {
+      triggerXvOpeningEffects();
+    }
     intro.classList.add('is-opening');
     invitation.removeAttribute('inert');
     invitation.setAttribute('aria-hidden', 'false');
@@ -532,14 +574,40 @@
     : null;
   $$('.reveal').forEach(element => observer ? observer.observe(element) : element.classList.add('visible'));
   const sparkleContainer = $('.sparkles');
-  if (cfg.decorations?.sparkles !== false && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    for (let index = 0; index < 24; index++) {
+  const isLuxuryXv = cfg.template === 'royal-xv';
+  if (cfg.decorations?.sparkles !== false && !prefersReducedMotion) {
+    const isSmallScreen = window.matchMedia('(max-width: 700px)').matches;
+    const particleCount = isLuxuryXv ? (isSmallScreen ? 18 : 28) : 24;
+    for (let index = 0; index < particleCount; index++) {
       const sparkle = document.createElement('i');
+      if (isLuxuryXv) {
+        sparkle.className = 'xv-particle';
+        sparkle.style.setProperty('--xv-duration', `${7 + Math.random() * 9}s`);
+        sparkle.style.setProperty('--xv-delay', `${-Math.random() * 14}s`);
+        sparkle.style.setProperty('--xv-drift', `${(Math.random() - .5) * 58}px`);
+        sparkle.style.setProperty('--xv-rise', `${-28 - Math.random() * 58}px`);
+      }
       sparkle.style.left = `${Math.random() * 100}%`;
       sparkle.style.top = `${Math.random() * 100}%`;
-      sparkle.style.animationDelay = `${Math.random() * 3}s`;
-      sparkle.style.animationDuration = `${2 + Math.random() * 3}s`;
+      if (!isLuxuryXv) {
+        sparkle.style.animationDelay = `${Math.random() * 3}s`;
+        sparkle.style.animationDuration = `${2 + Math.random() * 3}s`;
+      }
       sparkleContainer.append(sparkle);
+    }
+    if (isLuxuryXv) {
+      for (let index = 0; index < (isSmallScreen ? 2 : 3); index++) {
+        const butterfly = document.createElement('span');
+        butterfly.className = 'xv-butterfly';
+        butterfly.setAttribute('aria-hidden', 'true');
+        butterfly.style.left = `${12 + Math.random() * 76}%`;
+        butterfly.style.top = `${18 + Math.random() * 62}%`;
+        butterfly.style.setProperty('--xv-flight-duration', `${11 + Math.random() * 7}s`);
+        butterfly.style.setProperty('--xv-flight-delay', `${-Math.random() * 12}s`);
+        butterfly.style.setProperty('--xv-flight-x', `${(Math.random() - .5) * 100}px`);
+        butterfly.style.setProperty('--xv-flight-y', `${(Math.random() - .5) * 80}px`);
+        sparkleContainer.append(butterfly);
+      }
     }
   }
 })();
