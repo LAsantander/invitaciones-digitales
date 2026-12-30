@@ -995,6 +995,300 @@ body[data-template="modern-graduation"] .countdown-section { background: linear-
 @media (min-width: 701px) and (max-height: 700px) {
   .hero { height: calc(100svh - 74px); min-height: 510px; }
 }
+/* Recuperación de la identidad violeta Luxury XV. Solo afecta royal-xv. */
+body[data-template="royal-xv"] #intro {
+  --xv-deep: #32105C;
+  --xv-purple: #54247A;
+  --xv-lavender: #B99AD9;
+  --xv-gold: #D4AF37;
+  --xv-warm-white: #FFF9ED;
+  background:
+    radial-gradient(ellipse at 50% 28%,rgba(185,154,217,.2),transparent 39%),
+    radial-gradient(ellipse at 50% 74%,rgba(212,175,55,.12),transparent 52%),
+    linear-gradient(145deg,#32105C 0%,#54247A 54%,#32105C 100%);
+}
+body[data-template="royal-xv"] #intro::before { border-color: rgba(212,175,55,.56); box-shadow: inset 0 0 0 5px rgba(255,249,237,.035),0 0 30px rgba(212,175,55,.08); }
+body[data-template="royal-xv"] #intro::after { border-color: rgba(242,217,139,.27); }
+body[data-template="royal-xv"] .intro-glow { background: radial-gradient(circle,rgba(185,154,217,.2),rgba(212,175,55,.07) 43%,transparent 72%); }
+body[data-template="royal-xv"] .sparkles i { background: #F2D98B; box-shadow: 0 0 8px 1px rgba(242,217,139,.42); }
+body[data-template="royal-xv"] .envelope-shadow { background: rgba(24,5,47,.5); }
+body[data-template="royal-xv"] .envelope { filter: drop-shadow(0 20px 22px rgba(25,7,48,.42)); }
+body[data-template="royal-xv"] .envelope-back,
+body[data-template="royal-xv"] .envelope-front { border-color: rgba(212,175,55,.88); background: linear-gradient(145deg,#713e91 0%,#54247A 48%,#32105C 100%); }
+body[data-template="royal-xv"] .envelope-back::after { border-color: rgba(242,217,139,.38); }
+body[data-template="royal-xv"] .envelope-front { background: linear-gradient(145deg,#693889 0%,#54247A 55%,#381363 100%); }
+body[data-template="royal-xv"] .envelope-flap { background: linear-gradient(145deg,#B99AD9 0%,#754995 52%,#54247A 100%); box-shadow: inset 0 -1px 0 rgba(242,217,139,.82); }
+body[data-template="royal-xv"] .envelope-paper { box-shadow: 0 -5px 18px rgba(25,7,48,.28); }
+body[data-template="royal-xv"] .invite-card { box-shadow: 0 14px 40px rgba(25,7,48,.42); }
+body[data-template="royal-xv"] .card-monogram,
+body[data-template="royal-xv"] .card-title { color: #32105C; }
+body[data-template="royal-xv"] .card-date { color: #54247A; }
+body[data-template="royal-xv"] .wax-seal { background: radial-gradient(circle at 35% 30%,#D4AF37,#a77b20 68%,#755313); }
+body[data-template="royal-xv"] .intro h1,
+body[data-template="royal-xv"] .intro h1 em { color: #FFF9ED; text-shadow: 0 0 22px rgba(185,154,217,.34),0 2px 16px rgba(212,175,55,.18); }
+body[data-template="royal-xv"] .intro-date,
+body[data-template="royal-xv"] .intro-foot { color: rgba(255,249,237,.84); }
+body[data-template="royal-xv"] .open-invitation,
+body[data-template="royal-xv"] .intro button { border-color: #F2D98B; background: linear-gradient(135deg,#F2D98B,#D4AF37 62%,#b58c24); color: #32105C; box-shadow: 0 8px 24px rgba(212,175,55,.2),0 0 18px rgba(185,154,217,.14); }
+body[data-template="royal-xv"] .open-invitation:hover,
+body[data-template="royal-xv"] .intro button:hover { filter: brightness(1.06); box-shadow: 0 11px 28px rgba(212,175,55,.28),0 0 23px rgba(185,154,217,.2); }
+body[data-template="royal-xv"] .hero { background: linear-gradient(145deg,#32105C,#54247A 58%,#32105C); }
+body[data-template="royal-xv"] .hero-photo.image-placeholder { background: linear-gradient(145deg,#32105C,#54247A 55%,#704794); }
+body[data-template="royal-xv"] .hero-photo::after { background: radial-gradient(ellipse,rgba(212,175,55,.26),rgba(185,154,217,.2) 34%,transparent 72%); }
+body[data-template="royal-xv"] .hero-shade { background: linear-gradient(180deg,rgba(50,16,92,.1),rgba(50,16,92,.22) 45%,rgba(50,16,92,.9)); }
+body[data-template="royal-xv"] .hero h2 { color: #FFF9ED; text-shadow: 0 2px 22px rgba(50,16,92,.75),0 0 22px rgba(185,154,217,.24); }
+body[data-template="royal-xv"] .hero h2 em,
+body[data-template="royal-xv"] .hero .hero-date { color: #F2D98B; }
+body[data-template="royal-xv"] .invitation { --xv-deep:#32105C; --xv-purple:#54247A; --xv-lavender:#B99AD9; --xv-gold:#D4AF37; --xv-warm-white:#FFF9ED; background: linear-gradient(160deg,#32105C 0%,#54247A 48%,#32105C 100%); color: #FFF9ED; }
+body[data-template="royal-xv"] .topbar { border-bottom-color: rgba(212,175,55,.42); background: rgba(50,16,92,.96); box-shadow: 0 8px 28px rgba(30,8,54,.28); }
+body[data-template="royal-xv"] .brand span { color: #FFF9ED; }
+body[data-template="royal-xv"] .brand small,
+body[data-template="royal-xv"] .desktop-nav a { color: rgba(255,249,237,.84); }
+body[data-template="royal-xv"] .desktop-nav a:hover,
+body[data-template="royal-xv"] .desktop-nav a:focus-visible { color: #F2D98B; }
+body[data-template="royal-xv"] .sound-toggle { border-color: #F2D98B; background: linear-gradient(135deg,#F2D98B,#D4AF37 62%,#b58c24); color: #32105C; }
+body[data-template="royal-xv"] .sound-bars i { background: #32105C; }
+body[data-template="royal-xv"] .welcome,
+body[data-template="royal-xv"] .countdown-section,
+body[data-template="royal-xv"] .story,
+body[data-template="royal-xv"] .details,
+body[data-template="royal-xv"] .gallery-section,
+body[data-template="royal-xv"] .gifts,
+body[data-template="royal-xv"] .rsvp,
+body[data-template="royal-xv"] .footer { border-color: rgba(212,175,55,.28); background-color: #54247A; }
+body[data-template="royal-xv"] .welcome,
+body[data-template="royal-xv"] .gallery-section,
+body[data-template="royal-xv"] .footer { background-image: radial-gradient(ellipse at 50% 0,rgba(185,154,217,.2),transparent 58%),linear-gradient(180deg,#54247A,#32105C 55%,#54247A); }
+body[data-template="royal-xv"] .countdown-section,
+body[data-template="royal-xv"] .details,
+body[data-template="royal-xv"] .gifts { background-image: radial-gradient(ellipse at 50% 35%,rgba(212,175,55,.13),transparent 52%),linear-gradient(145deg,#54247A,#32105C 62%,#54247A); }
+body[data-template="royal-xv"] .story { background-image: radial-gradient(ellipse at 88% 48%,rgba(185,154,217,.18),transparent 48%),linear-gradient(145deg,#32105C,#54247A); }
+body[data-template="royal-xv"] .rsvp { background-image: radial-gradient(ellipse at 50% 30%,rgba(185,154,217,.2),transparent 50%),linear-gradient(145deg,#54247A,#32105C); }
+body[data-template="royal-xv"] .welcome h2,
+body[data-template="royal-xv"] .countdown-section h2,
+body[data-template="royal-xv"] .story-copy h2,
+body[data-template="royal-xv"] .details-head h2,
+body[data-template="royal-xv"] .gallery-section h2,
+body[data-template="royal-xv"] .gifts h2,
+body[data-template="royal-xv"] .rsvp h2,
+body[data-template="royal-xv"] .footer h2 { color: #FFF9ED; }
+body[data-template="royal-xv"] .welcome h2 em,
+body[data-template="royal-xv"] .story-copy h2 em,
+body[data-template="royal-xv"] .details-head h2 em,
+body[data-template="royal-xv"] .gallery-section h2 em,
+body[data-template="royal-xv"] .gifts h2 em,
+body[data-template="royal-xv"] .rsvp h2 em,
+body[data-template="royal-xv"] .footer h2 em { color: #F2D98B; }
+body[data-template="royal-xv"] .body-copy,
+body[data-template="royal-xv"] .gallery-note,
+body[data-template="royal-xv"] .story-sign,
+body[data-template="royal-xv"] .dress-code p:last-child,
+body[data-template="royal-xv"] .detail-card p:not(.eyebrow),
+body[data-template="royal-xv"] .additional-info article p,
+body[data-template="royal-xv"] #extraContent article p,
+body[data-template="royal-xv"] .footer > p:not(.eyebrow) { color: rgba(255,249,237,.86); }
+body[data-template="royal-xv"] .countdown > div { border-color: rgba(212,175,55,.42); background: linear-gradient(145deg,rgba(185,154,217,.2),rgba(50,16,92,.48)); box-shadow: inset 0 1px rgba(255,249,237,.08),0 8px 24px rgba(30,8,54,.2); }
+body[data-template="royal-xv"] .countdown strong { color: #FFF9ED; text-shadow: 0 0 18px rgba(185,154,217,.34); }
+body[data-template="royal-xv"] .schedule-card,
+body[data-template="royal-xv"] .people-role,
+body[data-template="royal-xv"] .additional-info article,
+body[data-template="royal-xv"] #extraContent article,
+body[data-template="royal-xv"] .dress-code { border-color: rgba(212,175,55,.42); background: linear-gradient(145deg,rgba(112,71,148,.94),rgba(50,16,92,.98)); box-shadow: 0 12px 30px rgba(30,8,54,.25),inset 0 1px rgba(255,249,237,.08); }
+body[data-template="royal-xv"] .schedule-card h3,
+body[data-template="royal-xv"] .people-role strong,
+body[data-template="royal-xv"] .dress-code h3,
+body[data-template="royal-xv"] .additional-info article strong,
+body[data-template="royal-xv"] #extraContent article strong { color: #FFF9ED; }
+body[data-template="royal-xv"] .text-link,
+body[data-template="royal-xv"] .gift-link,
+body[data-template="royal-xv"] .calendar-button,
+body[data-template="royal-xv"] .rsvp-button,
+body[data-template="royal-xv"] .share-button { border-color: #F2D98B; background: linear-gradient(135deg,#F2D98B 0%,#D4AF37 58%,#b58c24 100%); color: #32105C; box-shadow: 0 7px 20px rgba(212,175,55,.2),inset 0 1px rgba(255,249,237,.55); }
+body[data-template="royal-xv"] .text-link:hover,
+body[data-template="royal-xv"] .gift-link:hover,
+body[data-template="royal-xv"] .calendar-button:hover:not(:disabled),
+body[data-template="royal-xv"] .rsvp-button:hover,
+body[data-template="royal-xv"] .share-button:hover { box-shadow: 0 11px 26px rgba(212,175,55,.3),0 0 18px rgba(185,154,217,.18); }
+body[data-template="royal-xv"] .calendar-button span,
+body[data-template="royal-xv"] .gift-link span,
+body[data-template="royal-xv"] .share-button span,
+body[data-template="royal-xv"] .rsvp-button span { color: #32105C; }
+body[data-template="royal-xv"] .rsvp::after { background: radial-gradient(ellipse at 50% 32%,rgba(185,154,217,.2),transparent 47%),linear-gradient(90deg,rgba(50,16,92,.72),rgba(50,16,92,.42)); }
+body[data-template="royal-xv"] .rsvp h2 em,
+body[data-template="royal-xv"] .rsvp-content strong { color: #F2D98B; }
+body[data-template="royal-xv"] .rsvp-form input,
+body[data-template="royal-xv"] .rsvp-form select,
+body[data-template="royal-xv"] .rsvp-form textarea { border-color: rgba(242,217,139,.55); background: rgba(50,16,92,.72); color: #FFF9ED; }
+body[data-template="royal-xv"] .rsvp-form input:focus,
+body[data-template="royal-xv"] .rsvp-form select:focus,
+body[data-template="royal-xv"] .rsvp-form textarea:focus { border-color: #F2D98B; box-shadow: 0 0 0 3px rgba(212,175,55,.16); }
+body[data-template="royal-xv"] .rsvp-form select option { background: #32105C; color: #FFF9ED; }
+body[data-template="royal-xv"] .lightbox { border-color: rgba(212,175,55,.6); background: #32105C; }
+body[data-template="royal-xv"] .lightbox button { border-color: rgba(242,217,139,.7); background: rgba(84,36,122,.94); color: #F2D98B; }
+body[data-template="royal-xv"] .lightbox button:hover { background: #D4AF37; color: #32105C; }
+body[data-template="royal-xv"] .mobile-nav { border-color: rgba(212,175,55,.68); background: rgba(50,16,92,.97); box-shadow: 0 8px 26px rgba(30,8,54,.42),0 0 20px rgba(212,175,55,.13); }
+body[data-template="royal-xv"] .mobile-nav a { background: linear-gradient(135deg,#F2D98B,#D4AF37 65%,#b58c24); color: #32105C; }
+body[data-template="royal-xv"] .footer > small { border-color: rgba(212,175,55,.32); color: rgba(255,249,237,.72); }
+
+/* Luxury XV luminoso: lila y lavanda dominan todas las superficies. */
+body[data-template="royal-xv"] #intro {
+  --xv-lilac: #E6D5F5;
+  --xv-lavender: #D1B3EA;
+  --xv-violet: #A879D1;
+  --xv-elegant: #75469C;
+  --xv-champagne: #D4AF70;
+  --xv-white: #FFFAFF;
+  background:
+    radial-gradient(ellipse at 50% 24%,rgba(255,250,255,.88),transparent 37%),
+    radial-gradient(ellipse at 50% 75%,rgba(212,175,112,.17),transparent 48%),
+    linear-gradient(145deg,#E6D5F5 0%,#D1B3EA 54%,#E6D5F5 100%);
+  color: #75469C;
+}
+body[data-template="royal-xv"] #intro::before { border-color: rgba(212,175,112,.76); box-shadow: inset 0 0 0 5px rgba(255,250,255,.28),0 0 30px rgba(212,175,112,.15); }
+body[data-template="royal-xv"] #intro::after { border-color: rgba(117,70,156,.2); }
+body[data-template="royal-xv"] .intro-glow { background: radial-gradient(circle,rgba(255,250,255,.78),rgba(212,175,112,.16) 45%,transparent 72%); }
+body[data-template="royal-xv"] .sparkles i { background: #D4AF70; box-shadow: 0 0 8px 1px rgba(212,175,112,.48); }
+body[data-template="royal-xv"] .envelope-shadow { background: rgba(117,70,156,.18); }
+body[data-template="royal-xv"] .envelope { filter: drop-shadow(0 20px 22px rgba(117,70,156,.2)); }
+body[data-template="royal-xv"] .envelope-back,
+body[data-template="royal-xv"] .envelope-front { border-color: rgba(212,175,112,.92); background: linear-gradient(145deg,#FFFAFF 0%,#E6D5F5 48%,#D1B3EA 100%); }
+body[data-template="royal-xv"] .envelope-back::after { border-color: rgba(212,175,112,.5); }
+body[data-template="royal-xv"] .envelope-front { background: linear-gradient(145deg,#F4EAFB 0%,#D1B3EA 56%,#B99AD9 100%); }
+body[data-template="royal-xv"] .envelope-flap { background: linear-gradient(145deg,#FFFAFF 0%,#D1B3EA 52%,#A879D1 100%); box-shadow: inset 0 -1px 0 rgba(212,175,112,.85); }
+body[data-template="royal-xv"] .envelope-paper { border-color: rgba(212,175,112,.62); box-shadow: 0 -5px 18px rgba(117,70,156,.13); }
+body[data-template="royal-xv"] .invite-card { border-color: rgba(212,175,112,.9); background: linear-gradient(155deg,#FFFAFF,#fff8ff 68%,#F4EAFB); box-shadow: 0 14px 40px rgba(117,70,156,.18); color: #75469C; }
+body[data-template="royal-xv"] .invite-card::before { border-color: rgba(212,175,112,.48); }
+body[data-template="royal-xv"] .card-monogram,
+body[data-template="royal-xv"] .card-title { color: #75469C; }
+body[data-template="royal-xv"] .card-line { border-color: #D4AF70; }
+body[data-template="royal-xv"] .card-date { color: #75469C; }
+body[data-template="royal-xv"] .card-flower { color: #A879D1; }
+body[data-template="royal-xv"] .wax-seal { border-color: rgba(255,250,255,.7); background: radial-gradient(circle at 35% 30%,#D4AF70,#bd9251 68%,#98703b); box-shadow: 0 4px 12px rgba(117,70,156,.18); }
+body[data-template="royal-xv"] .intro h1,
+body[data-template="royal-xv"] .intro h1 em { color: #75469C; text-shadow: 0 1px 0 rgba(255,250,255,.65),0 0 18px rgba(255,250,255,.5); }
+body[data-template="royal-xv"] .intro h1 i { color: #D4AF70; }
+body[data-template="royal-xv"] .intro-date,
+body[data-template="royal-xv"] .intro-foot { color: #75469C; }
+body[data-template="royal-xv"] .open-button { border-color: #D4AF70; background: linear-gradient(135deg,#B88BD9,#A879D1 62%,#9667bf); color: #32105C; box-shadow: 0 8px 24px rgba(117,70,156,.2),0 0 18px rgba(212,175,112,.16); }
+body[data-template="royal-xv"] .open-button:hover { border-color: #D4AF70; background: linear-gradient(135deg,#C49BE1,#A879D1 62%,#9667bf); box-shadow: 0 11px 28px rgba(117,70,156,.24),0 0 22px rgba(212,175,112,.2); }
+body[data-template="royal-xv"] .button-icon,
+body[data-template="royal-xv"] .button-arrow { color: #FFF9ED; }
+body[data-template="royal-xv"] .hero { background: linear-gradient(145deg,#E6D5F5,#D1B3EA 58%,#E6D5F5); color: #75469C; }
+body[data-template="royal-xv"] .hero-photo.image-placeholder { background: linear-gradient(145deg,#E6D5F5,#D1B3EA 55%,#A879D1); }
+body[data-template="royal-xv"] .hero-photo::after { background: radial-gradient(ellipse,rgba(255,250,255,.68),rgba(212,175,112,.2) 38%,transparent 72%); }
+body[data-template="royal-xv"] .hero-shade { background: linear-gradient(180deg,rgba(230,213,245,.02),rgba(117,70,156,.08) 48%,rgba(117,70,156,.74)); }
+body[data-template="royal-xv"] .hero h2 { color: #FFFAFF; text-shadow: 0 2px 22px rgba(50,16,92,.48),0 0 20px rgba(117,70,156,.36); }
+body[data-template="royal-xv"] .hero h2 em,
+body[data-template="royal-xv"] .hero .hero-date { color: #F5DDAA; }
+body[data-template="royal-xv"] .invitation { --xv-deep:#75469C; --xv-purple:#A879D1; --xv-lavender:#D1B3EA; --xv-gold:#D4AF70; --xv-warm-white:#FFFAFF; background: linear-gradient(160deg,#E6D5F5 0%,#D1B3EA 48%,#E6D5F5 100%); color: #75469C; }
+body[data-template="royal-xv"] .topbar { border-bottom-color: rgba(212,175,112,.56); background: rgba(255,250,255,.94); box-shadow: 0 8px 28px rgba(117,70,156,.1); }
+body[data-template="royal-xv"] .brand span,
+body[data-template="royal-xv"] .desktop-nav a { color: #75469C; }
+body[data-template="royal-xv"] .brand small { color: #75469C; }
+body[data-template="royal-xv"] .desktop-nav a:hover,
+body[data-template="royal-xv"] .desktop-nav a:focus-visible { color: #A879D1; }
+body[data-template="royal-xv"] .sound-toggle { border-color: #D4AF70; background: linear-gradient(135deg,#B88BD9,#A879D1 62%,#9667bf); color: #32105C; }
+body[data-template="royal-xv"] .sound-bars i { background: #32105C; }
+body[data-template="royal-xv"] .welcome,
+body[data-template="royal-xv"] .countdown-section,
+body[data-template="royal-xv"] .story,
+body[data-template="royal-xv"] .details,
+body[data-template="royal-xv"] .gallery-section,
+body[data-template="royal-xv"] .gifts,
+body[data-template="royal-xv"] .rsvp,
+body[data-template="royal-xv"] .footer { border-color: rgba(212,175,112,.38); background-color: #E6D5F5; color: #75469C; }
+body[data-template="royal-xv"] .welcome,
+body[data-template="royal-xv"] .gallery-section,
+body[data-template="royal-xv"] .footer { background-image: radial-gradient(ellipse at 50% 0,rgba(255,250,255,.8),transparent 58%),linear-gradient(180deg,#E6D5F5,#D1B3EA 55%,#E6D5F5); }
+body[data-template="royal-xv"] .countdown-section,
+body[data-template="royal-xv"] .details,
+body[data-template="royal-xv"] .gifts { background-image: radial-gradient(ellipse at 50% 35%,rgba(212,175,112,.14),transparent 52%),linear-gradient(145deg,#FFFAFF,#E6D5F5 62%,#D1B3EA); }
+body[data-template="royal-xv"] .story { background-image: radial-gradient(ellipse at 88% 48%,rgba(255,250,255,.72),transparent 48%),linear-gradient(145deg,#D1B3EA,#E6D5F5); }
+body[data-template="royal-xv"] .rsvp { background-image: radial-gradient(ellipse at 50% 30%,rgba(255,250,255,.85),transparent 50%),linear-gradient(145deg,#D1B3EA,#E6D5F5); }
+body[data-template="royal-xv"] .welcome h2,
+body[data-template="royal-xv"] .countdown-section h2,
+body[data-template="royal-xv"] .story-copy h2,
+body[data-template="royal-xv"] .details-head h2,
+body[data-template="royal-xv"] .gallery-section h2,
+body[data-template="royal-xv"] .gifts h2,
+body[data-template="royal-xv"] .rsvp h2,
+body[data-template="royal-xv"] .footer h2,
+body[data-template="royal-xv"] .welcome h2 em,
+body[data-template="royal-xv"] .story-copy h2 em,
+body[data-template="royal-xv"] .details-head h2 em,
+body[data-template="royal-xv"] .gallery-section h2 em,
+body[data-template="royal-xv"] .gifts h2 em,
+body[data-template="royal-xv"] .rsvp h2 em,
+body[data-template="royal-xv"] .footer h2 em { color: #75469C; }
+body[data-template="royal-xv"] .eyebrow,
+body[data-template="royal-xv"] .section-mark,
+body[data-template="royal-xv"] .thin-rule,
+body[data-template="royal-xv"] .detail-icon,
+body[data-template="royal-xv"] .dress-icon,
+body[data-template="royal-xv"] .gift-icon,
+body[data-template="royal-xv"] .countdown span,
+body[data-template="royal-xv"] .countdown > b,
+body[data-template="royal-xv"] .countdown-message { color: #75469C; }
+body[data-template="royal-xv"] .body-copy,
+body[data-template="royal-xv"] .gallery-note,
+body[data-template="royal-xv"] .story-sign,
+body[data-template="royal-xv"] .dress-code p:last-child,
+body[data-template="royal-xv"] .detail-card p:not(.eyebrow),
+body[data-template="royal-xv"] .additional-info article p,
+body[data-template="royal-xv"] #extraContent article p,
+body[data-template="royal-xv"] .footer > p:not(.eyebrow) { color: #5A3877; }
+body[data-template="royal-xv"] .countdown > div { border-color: rgba(212,175,112,.66); background: linear-gradient(145deg,rgba(255,250,255,.92),rgba(209,179,234,.74)); box-shadow: inset 0 1px rgba(255,250,255,.85),0 8px 24px rgba(117,70,156,.12); }
+body[data-template="royal-xv"] .countdown strong { color: #75469C; text-shadow: 0 0 16px rgba(168,121,209,.2); }
+body[data-template="royal-xv"] .story-photo { border-color: rgba(212,175,112,.78); box-shadow: 0 20px 50px rgba(117,70,156,.18),0 0 28px rgba(212,175,112,.13); }
+body[data-template="royal-xv"] .story-photo::after { border-color: rgba(212,175,112,.72); }
+body[data-template="royal-xv"] .schedule-card,
+body[data-template="royal-xv"] .people-role,
+body[data-template="royal-xv"] .additional-info article,
+body[data-template="royal-xv"] #extraContent article,
+body[data-template="royal-xv"] .dress-code { border-color: rgba(212,175,112,.68); background: linear-gradient(145deg,rgba(255,250,255,.96),rgba(230,213,245,.9)); box-shadow: 0 12px 30px rgba(117,70,156,.12),inset 0 1px rgba(255,250,255,.9); }
+body[data-template="royal-xv"] .schedule-card h3,
+body[data-template="royal-xv"] .people-role strong,
+body[data-template="royal-xv"] .dress-code h3,
+body[data-template="royal-xv"] .additional-info article strong,
+body[data-template="royal-xv"] #extraContent article strong,
+body[data-template="royal-xv"] .people-role span { color: #75469C; }
+body[data-template="royal-xv"] .text-link,
+body[data-template="royal-xv"] .gift-link,
+body[data-template="royal-xv"] .calendar-button,
+body[data-template="royal-xv"] .rsvp-button,
+body[data-template="royal-xv"] .share-button { border-color: #D4AF70; background: linear-gradient(135deg,#B88BD9 0%,#A879D1 58%,#9667bf 100%); color: #32105C; box-shadow: 0 7px 20px rgba(117,70,156,.2),inset 0 1px rgba(255,250,255,.45); }
+body[data-template="royal-xv"] .text-link:hover,
+body[data-template="royal-xv"] .gift-link:hover,
+body[data-template="royal-xv"] .calendar-button:hover:not(:disabled),
+body[data-template="royal-xv"] .rsvp-button:hover,
+body[data-template="royal-xv"] .share-button:hover { box-shadow: 0 11px 26px rgba(117,70,156,.25),0 0 18px rgba(212,175,112,.2); }
+body[data-template="royal-xv"] .calendar-button span,
+body[data-template="royal-xv"] .gift-link span,
+body[data-template="royal-xv"] .share-button span,
+body[data-template="royal-xv"] .rsvp-button span { color: #32105C; }
+body[data-template="royal-xv"] .rsvp::after { background: radial-gradient(ellipse at 50% 32%,rgba(255,250,255,.46),transparent 47%),linear-gradient(90deg,rgba(230,213,245,.25),rgba(209,179,234,.16)); }
+body[data-template="royal-xv"] .rsvp-content strong { color: #75469C; }
+body[data-template="royal-xv"] .rsvp-form input,
+body[data-template="royal-xv"] .rsvp-form select,
+body[data-template="royal-xv"] .rsvp-form textarea { border-color: rgba(117,70,156,.38); background: rgba(255,250,255,.88); color: #32105C; }
+body[data-template="royal-xv"] .rsvp-form input::placeholder,
+body[data-template="royal-xv"] .rsvp-form textarea::placeholder { color: #674b7e; opacity: .78; }
+body[data-template="royal-xv"] .rsvp-form input:focus,
+body[data-template="royal-xv"] .rsvp-form select:focus,
+body[data-template="royal-xv"] .rsvp-form textarea:focus { border-color: #A879D1; box-shadow: 0 0 0 3px rgba(168,121,209,.2); }
+body[data-template="royal-xv"] .rsvp-form select option { background: #FFFAFF; color: #32105C; }
+body[data-template="royal-xv"] .rsvp-form .rsvp-note,
+body[data-template="royal-xv"] .form-status { color: #5A3877; }
+body[data-template="royal-xv"] .gallery-item { border-color: rgba(212,175,112,.78); box-shadow: 0 12px 28px rgba(117,70,156,.16); }
+body[data-template="royal-xv"] .gallery-item:hover { border-color: #D4AF70; box-shadow: 0 17px 34px rgba(117,70,156,.22),0 0 19px rgba(212,175,112,.18); }
+body[data-template="royal-xv"] .gallery-item:focus-visible { outline-color: #75469C; }
+body[data-template="royal-xv"] .lightbox { border-color: #D4AF70; background: rgba(230,213,245,.96); }
+body[data-template="royal-xv"] .lightbox button { border-color: rgba(255,250,255,.7); background: rgba(117,70,156,.94); color: #FFFAFF; }
+body[data-template="royal-xv"] .lightbox button:hover { background: #A879D1; color: #32105C; }
+body[data-template="royal-xv"] .mobile-nav { border-color: rgba(212,175,112,.76); background: rgba(255,250,255,.97); box-shadow: 0 8px 26px rgba(117,70,156,.2),0 0 20px rgba(212,175,112,.14); }
+body[data-template="royal-xv"] .mobile-nav a { background: linear-gradient(135deg,#B88BD9,#A879D1 65%,#9667bf); color: #32105C; }
+body[data-template="royal-xv"] .footer > small { border-color: rgba(212,175,112,.52); color: #5A3877; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { transform: none; opacity: 1; }
