@@ -1275,6 +1275,7 @@ body[data-template="royal-xv"] .calendar-button span,
 body[data-template="royal-xv"] .gift-link span,
 body[data-template="royal-xv"] .share-button span,
 body[data-template="royal-xv"] .rsvp-button span { color: #32105C; }
+body[data-template="royal-xv"] #calendarButton { display: none; }
 body[data-template="royal-xv"] .rsvp::after { background: radial-gradient(ellipse at 50% 32%,rgba(255,250,255,.46),transparent 47%),linear-gradient(90deg,rgba(230,213,245,.25),rgba(209,179,234,.16)); }
 body[data-template="royal-xv"] .rsvp { color: #3F2A50; }
 body[data-template="royal-xv"] .rsvp .eyebrow,
