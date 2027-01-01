@@ -350,18 +350,28 @@
   }
 
   openButton.addEventListener('click', () => {
-    if (intro.classList.contains('is-opening')) return;
+    if (intro.classList.contains('is-opening') || openButton.disabled) return;
+    const isXvEnvelope = cfg.template === 'royal-xv';
+    openButton.disabled = true;
     if (cfg.template === 'royal-xv' && cfg.decorations?.sparkles !== false && !prefersReducedMotion) {
       triggerXvOpeningEffects();
     }
     intro.classList.add('is-opening');
+    if (isXvEnvelope) {
+      const cardLiftDelay = prefersReducedMotion ? 30 : 680;
+      const cardRevealDelay = prefersReducedMotion ? 60 : 1480;
+      window.setTimeout(() => intro.classList.add('card-lifting'), cardLiftDelay);
+      window.setTimeout(() => intro.classList.add('card-revealed'), cardRevealDelay);
+    }
     invitation.removeAttribute('inert');
     invitation.setAttribute('aria-hidden', 'false');
     document.body.classList.add('is-open');
     intro.setAttribute('aria-hidden', 'true');
     invitation.focus({ preventScroll: true });
-    window.setTimeout(() => { intro.classList.add('is-hidden'); window.scrollTo({ top: 0, behavior: 'smooth' }); }, 1450);
-    window.setTimeout(() => { intro.hidden = true; }, 2500);
+    const introFadeDelay = isXvEnvelope ? (prefersReducedMotion ? 130 : 2860) : 1450;
+    const introHideDelay = isXvEnvelope ? (prefersReducedMotion ? 180 : 3900) : 2500;
+    window.setTimeout(() => { intro.classList.add('is-hidden'); window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' }); }, introFadeDelay);
+    window.setTimeout(() => { intro.hidden = true; }, introHideDelay);
     playMusic();
   });
 

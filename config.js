@@ -181,6 +181,7 @@ window.INVITATION_PRESETS = {
     people: [{ name: "Nicole", role: "Quinceañera" }, { name: "Familia de ejemplo", role: "Familia anfitriona" }],
     hero: { primary: "Nicole", connector: "·", secondary: "Mis XV" }, signature: "Nicole", monogram: "XV", showPeopleRoles: true,
     copy: {
+      introButton: "Toca para abrir la invitación",
       cardTitle: "Mis quince años", heroEyebrow: "UNA NOCHE PARA SOÑAR", heroCaption: "MIS QUINCE AÑOS",
       welcomeEyebrow: "CON MUCHA ILUSIÓN", welcomeTitle: "Un sueño que", welcomeEmphasis: "quiero compartir",
       welcomeMessage: "Acompáñame a celebrar esta etapa tan especial junto a mi familia y amistades.",

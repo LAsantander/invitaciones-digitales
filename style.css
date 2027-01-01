@@ -1295,3 +1295,176 @@ body[data-template="royal-xv"] .footer > small { border-color: rgba(212,175,112,
   .sparkles { display: none; }
   body[data-template="royal-xv"] .reveal { transform: none; opacity: 1; transition: none; transition-delay: 0s !important; }
 }
+
+/* Apertura física de la invitación: únicamente plantilla de quinceañera. */
+body[data-template="royal-xv"] .envelope-scene { perspective: 1250px; perspective-origin: 50% 35%; isolation: isolate; }
+body[data-template="royal-xv"] .envelope {
+  transform-style: flat;
+  filter: none;
+}
+body[data-template="royal-xv"] .envelope-back { z-index: 0; }
+body[data-template="royal-xv"] .envelope-paper { z-index: 1; }
+body[data-template="royal-xv"] .envelope-back {
+  overflow: hidden;
+  background:
+    repeating-linear-gradient(0deg,rgba(255,255,255,.1) 0 1px,transparent 1px 4px),
+    linear-gradient(145deg,#fdf8ff 0%,#e5d2f4 48%,#c6a5e1 100%);
+}
+body[data-template="royal-xv"] .envelope-back::before {
+  position: absolute; inset: 6px; border: 1px solid rgba(212,175,112,.35); content: ''; pointer-events: none;
+}
+body[data-template="royal-xv"] .envelope-front {
+  overflow: hidden;
+  clip-path: polygon(0 0,50% 57%,100% 0,100% 100%,0 100%);
+  background:
+    linear-gradient(32deg,transparent 49.6%,rgba(212,175,112,.55) 50%,transparent 50.5%),
+    linear-gradient(145deg,#f6edfc 0%,#d8bdea 56%,#b88bd9 100%);
+  box-shadow: inset 0 1px rgba(255,250,255,.9),inset 0 -12px 25px rgba(117,70,156,.08);
+}
+body[data-template="royal-xv"] .envelope-front::before,
+body[data-template="royal-xv"] .envelope-front::after {
+  position: absolute; top: 0; width: 52%; height: 100%; content: ''; pointer-events: none;
+}
+body[data-template="royal-xv"] .envelope-front::before {
+  left: 0; clip-path: polygon(0 0,100% 57%,100% 100%,0 100%);
+  background: linear-gradient(30deg,rgba(255,250,255,.5),rgba(168,121,209,.16));
+}
+body[data-template="royal-xv"] .envelope-front::after {
+  right: 0; clip-path: polygon(0 57%,100% 0,100% 100%,0 100%);
+  background: linear-gradient(145deg,rgba(117,70,156,.05),rgba(117,70,156,.2));
+}
+body[data-template="royal-xv"] .envelope-flap {
+  z-index: 7;
+  transform-origin: 50% 0;
+  transform-style: preserve-3d;
+  backface-visibility: visible;
+  clip-path: polygon(0 0,100% 0,50% 63%);
+  background:
+    linear-gradient(145deg,rgba(255,255,255,.36),transparent 48%),
+    linear-gradient(145deg,#fffaff 0%,#d8bdea 54%,#a879d1 100%);
+  box-shadow: inset 0 -1px 0 rgba(212,175,112,.95),0 7px 12px rgba(85,48,116,.13);
+  transition: transform .82s cubic-bezier(.2,.72,.22,1),z-index 0s .35s;
+}
+body[data-template="royal-xv"] #intro.is-opening .envelope-flap {
+  z-index: 1; transform: rotateX(180deg);
+}
+body[data-template="royal-xv"] .envelope-paper {
+  top: 10%; left: 9%; right: 9%; height: 84%;
+  background: repeating-linear-gradient(0deg,rgba(117,70,156,.025) 0 1px,transparent 1px 5px),linear-gradient(160deg,#fffaff,#f5ecfa);
+}
+body[data-template="royal-xv"] .invite-card {
+  z-index: 2;
+  top: 10%; left: 12%; right: 12%; height: 74%;
+  border-radius: 2px;
+  transform: translateY(8px) rotate(-1.2deg) scale(.96);
+  transform-origin: 50% 100%;
+  transition: transform 1.05s cubic-bezier(.18,.7,.22,1),box-shadow .8s ease,border-radius .8s ease;
+  background:
+    radial-gradient(ellipse at 50% 0,rgba(255,255,255,.98),transparent 60%),
+    repeating-linear-gradient(0deg,rgba(117,70,156,.025) 0 1px,transparent 1px 5px),
+    linear-gradient(155deg,#fffaff,#f3e9fa);
+  box-shadow: 0 5px 15px rgba(70,42,92,.15),inset 0 0 22px rgba(212,175,112,.06);
+}
+body[data-template="royal-xv"] .invite-card::before { inset: 10px; border-color: rgba(212,175,112,.68); }
+body[data-template="royal-xv"] .card-ornament {
+  margin-bottom: 3px; color: #c39a56; font-size: 16px; line-height: 1;
+  text-shadow: 0 1px #fff;
+}
+body[data-template="royal-xv"] .card-name {
+  color: #75469C; font: italic 25px/1.05 var(--xv-serif); letter-spacing: .035em;
+}
+body[data-template="royal-xv"] .invite-card .card-monogram { margin-top: 5px; font-size: 18px; }
+body[data-template="royal-xv"] .card-line { width: 48px; margin: 7px; }
+body[data-template="royal-xv"] .invite-card .card-title { font-size: 18px; }
+body[data-template="royal-xv"] .invite-card .card-date { margin-top: 5px; font-size: 7px; letter-spacing: 1.3px; }
+body[data-template="royal-xv"] .wax-seal {
+  z-index: 8; width: 56px; height: 56px;
+  background: radial-gradient(circle at 32% 26%,#fff0c5 0%,#d4af70 38%,#aa7d3d 76%,#805c31 100%);
+  box-shadow: inset 0 2px 4px rgba(255,255,255,.72),0 5px 11px rgba(74,48,96,.28);
+  transition: opacity .35s ease,transform .5s cubic-bezier(.2,.7,.2,1);
+}
+body[data-template="royal-xv"] #intro.is-opening .wax-seal { opacity: 0; transform: translate(-50%,-50%) scale(.55) rotate(18deg); }
+body[data-template="royal-xv"] #intro.card-lifting .invite-card {
+  transform: translateY(-52px) rotate(-1deg) scale(.98);
+  box-shadow: 0 15px 26px rgba(70,42,92,.22),inset 0 0 22px rgba(212,175,112,.06);
+}
+body[data-template="royal-xv"] #intro.card-revealed .invite-card {
+  z-index: 9; transform: translateY(-222px) rotate(-1deg) scale(1.045);
+  border-radius: 3px;
+  box-shadow: 0 25px 45px rgba(70,42,92,.26),0 0 24px rgba(212,175,112,.16),inset 0 0 22px rgba(212,175,112,.06);
+}
+body[data-template="royal-xv"] #intro.card-revealed .envelope-flap { z-index: 1; }
+body[data-template="royal-xv"] #intro.is-opening .open-button { pointer-events: none; }
+@media (max-width: 700px) {
+  body[data-template="royal-xv"] .envelope-scene { perspective: 950px; }
+  body[data-template="royal-xv"] #intro.card-revealed .invite-card { transform: translateY(-188px) rotate(-1deg) scale(1.015); }
+}
+@media (max-height: 680px) {
+  body[data-template="royal-xv"] #intro.card-revealed .invite-card { transform: translateY(-170px) rotate(-1deg) scale(1.01); }
+}
+@media (prefers-reduced-motion: reduce) {
+  body[data-template="royal-xv"] .invite-card,
+  body[data-template="royal-xv"] .envelope-flap,
+  body[data-template="royal-xv"] .wax-seal { transition-duration: .01ms; }
+}
+
+/* Portarretrato ornamental: contenido exclusivo de la foto de historia royal-xv. */
+body[data-template="royal-xv"] .story-frame {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: clamp(16px,2.1vw,25px);
+  border: 1px solid rgba(255,250,255,.9);
+  border-radius: 13px;
+  background:
+    linear-gradient(135deg,#fff5d9 0%,#D4AF70 13%,#f8e8c4 23%,#b78b4f 31%,#FFFAFF 37%,#D1B3EA 45%,#E6D5F5 53%,#75469C 58%,#D4AF70 64%,#fff1cf 72%,#b88d50 82%,#fff9e9 91%,#D4AF70 100%);
+  box-shadow: 0 22px 48px rgba(66,39,88,.24),0 7px 14px rgba(117,70,156,.13),inset 0 1px 0 #fff,inset 0 -2px 4px rgba(91,53,120,.32);
+  transition: transform .5s var(--ease),box-shadow .5s var(--ease);
+}
+body[data-template="royal-xv"] .story-frame::before {
+  position: absolute;
+  z-index: 2;
+  inset: 5px;
+  border: 1px solid rgba(255,250,255,.76);
+  border-radius: 9px;
+  box-shadow: inset 0 0 0 1px rgba(168,121,209,.3),0 0 0 1px rgba(168,121,209,.18);
+  content: '';
+  pointer-events: none;
+}
+body[data-template="royal-xv"] .story-photo {
+  position: relative;
+  z-index: 0;
+  width: 100%;
+  height: 440px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 4px;
+  background-color: #E6D5F5;
+  background-position: center;
+  background-size: cover;
+  box-shadow: inset 0 0 0 1px rgba(255,250,255,.7),0 2px 7px rgba(50,25,72,.25);
+}
+body[data-template="royal-xv"] .story-photo::before,
+body[data-template="royal-xv"] .story-photo::after { content: none; }
+body[data-template="royal-xv"] .story-frame-ornaments {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 1px 1px rgba(82,48,105,.35));
+  pointer-events: none;
+}
+body[data-template="royal-xv"] .story-frame:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 26px 52px rgba(66,39,88,.27),0 0 28px rgba(212,175,112,.26),inset 0 1px 0 #fff,inset 0 -2px 4px rgba(91,53,120,.32);
+}
+@media (max-width: 700px) {
+  body[data-template="royal-xv"] .story-frame { padding: 17px; border-radius: 11px; }
+  body[data-template="royal-xv"] .story-photo { height: 370px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body[data-template="royal-xv"] .story-frame { transition-duration: .01ms; }
+}
