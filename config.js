@@ -85,7 +85,7 @@ function createPreset(data) {
     },
     event: {
       date: data.date || "2027-12-31T18:00:00-05:00",
-      dateLabel: data.dateLabel || "Fecha demostrativa — reemplazar",
+      dateLabel: data.dateLabel || "8 de Febrero del 2027",
       shortDate: data.shortDate || "FECHA DEMO",
       timezone: "America/Panama",
       durationMinutes: data.durationMinutes || 240,
@@ -176,9 +176,12 @@ window.INVITATION_PRESETS = {
     }
   }),
 
+
+
+
   quinceanera: createPreset({
     id: "quinceanera", label: "Quinceaños", visualTemplate: "royal-xv",
-    people: [{ name: "Nicole", role: "Quinceañera" }, { name: "Familia de ejemplo", role: "Familia anfitriona" }],
+    people: [{ name: "Nicole", role: "Quinceañera" }, { name: "Familia Pinto ", role: "Familia anfitriona" }],
     hero: { primary: "Nicole", connector: "·", secondary: "Mis XV" }, signature: "Nicole", monogram: "XV", showPeopleRoles: true,
     copy: {
       introButton: "Toca para abrir la invitación",
@@ -208,6 +211,11 @@ window.INVITATION_PRESETS = {
     colors: { ink: "#030303", gold: "#c5a0d0", cream: "#fbf5fc", blush: "#efe0f1", deep: "#392945" },
     rsvpMessages: { yes: "Hola, soy {guestName}. Confirmo mi asistencia a {event} de {people}. Acompañantes: {guests}.", no: "Hola, soy {guestName}. No podré asistir a {event} de {people}." }
   }),
+
+
+
+
+
 
   birthday: createPreset({
     id: "birthday", label: "Cumpleaños", visualTemplate: "festive-birthday",
