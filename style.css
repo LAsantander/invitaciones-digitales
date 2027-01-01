@@ -1179,6 +1179,16 @@ body[data-template="royal-xv"] .hero-shade { background: linear-gradient(180deg,
 body[data-template="royal-xv"] .hero h2 { color: #FFFAFF; text-shadow: 0 2px 22px rgba(50,16,92,.48),0 0 20px rgba(117,70,156,.36); }
 body[data-template="royal-xv"] .hero h2 em,
 body[data-template="royal-xv"] .hero .hero-date { color: #F5DDAA; }
+body[data-template="royal-xv"] .hero .eyebrow.light {
+  color: #FFFAFF;
+  font-weight: 600;
+  text-shadow: 0 1px 3px rgba(38,12,58,.96),0 0 11px rgba(38,12,58,.78);
+  -webkit-text-stroke: .2px rgba(38,12,58,.55);
+}
+body[data-template="royal-xv"] .hero .hero-date,
+body[data-template="royal-xv"] .hero-caption {
+  text-shadow: 0 1px 4px rgba(38,12,58,.92),0 0 10px rgba(38,12,58,.58);
+}
 body[data-template="royal-xv"] .invitation { --xv-deep:#75469C; --xv-purple:#A879D1; --xv-lavender:#D1B3EA; --xv-gold:#D4AF70; --xv-warm-white:#FFFAFF; background: linear-gradient(160deg,#E6D5F5 0%,#D1B3EA 48%,#E6D5F5 100%); color: #75469C; }
 body[data-template="royal-xv"] .topbar { border-bottom-color: rgba(212,175,112,.56); background: rgba(255,250,255,.94); box-shadow: 0 8px 28px rgba(117,70,156,.1); }
 body[data-template="royal-xv"] .brand span,
@@ -1538,4 +1548,198 @@ body[data-template="royal-xv"] .xv-butterfly::after {
     width: 9px;
     height: 11px;
   }
+}
+
+/* Calendario y personaje decorativo asociados a la fecha de la cuenta regresiva XV. */
+body[data-template="royal-xv"] .dress-code-color-hearts {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+  padding: 5px 9px 6px;
+  border: 1px solid rgba(212,175,112,.62);
+  border-radius: 999px;
+  background: linear-gradient(135deg,rgba(255,250,255,.98),rgba(246,235,251,.96));
+  box-shadow: 0 3px 10px rgba(76,48,92,.12),inset 0 1px rgba(255,255,255,.95);
+  font-size: 19px;
+  line-height: 1;
+}
+body[data-template="royal-xv"] .dress-code-color-heart {
+  display: inline-block;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1px 1px rgba(59,35,73,.18));
+}
+body[data-template="royal-xv"] .dress-code-color-heart.is-lilac-light {
+  background-image: linear-gradient(135deg,#f4e9fc,#D1B3EA);
+}
+body[data-template="royal-xv"] .dress-code-color-heart.is-lavender {
+  background-image: linear-gradient(135deg,#D1B3EA,#ab82cc);
+}
+body[data-template="royal-xv"] .dress-code-color-heart.is-violet {
+  background-image: linear-gradient(135deg,#a77dc5,#75469C);
+}
+body[data-template="royal-xv"] .dress-code-color-heart.is-yellow-light {
+  background-image: linear-gradient(135deg,#FFF5C5,#FFE98A);
+}
+body[data-template="royal-xv"] .dress-code-color-heart.is-yellow {
+  background-image: linear-gradient(135deg,#FFE98A,#F4D35E);
+}
+body[data-template="royal-xv"] .dress-code-color-heart.is-gold {
+  background-image: linear-gradient(135deg,#F4D35E,#D9A420);
+}
+body[data-template="royal-xv"] .countdown-calendar-layout[hidden] {
+  display: none;
+}
+body[data-template="royal-xv"] .countdown-calendar-layout {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(8px,2vw,22px);
+  margin: 28px auto 0;
+}
+body[data-template="royal-xv"] .countdown-calendar-companion {
+  display: block;
+  width: clamp(112px,15vw,190px);
+  height: clamp(150px,20vw,245px);
+  flex: 0 1 auto;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 12px rgba(73,45,91,.16));
+}
+body[data-template="royal-xv"] .countdown-calendar {
+  width: min(100%,250px);
+  flex: 0 0 min(250px,58vw);
+  margin: 0;
+  padding: 15px 17px 17px;
+  border: 1px solid rgba(212,175,112,.7);
+  border-radius: 13px;
+  background: linear-gradient(145deg,rgba(255,250,255,.94),rgba(230,213,245,.92));
+  box-shadow: 0 10px 26px rgba(117,70,156,.14),inset 0 1px rgba(255,255,255,.9);
+  color: #75469C;
+}
+body[data-template="royal-xv"] .countdown-calendar-month {
+  margin: 0 0 11px;
+  color: #75469C;
+  font: 500 12px/1.2 var(--xv-serif);
+  letter-spacing: .09em;
+  text-align: center;
+  text-transform: none;
+}
+body[data-template="royal-xv"] .countdown-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7,minmax(0,1fr));
+  gap: 3px;
+  text-align: center;
+}
+body[data-template="royal-xv"] .countdown-calendar-weekday,
+body[data-template="royal-xv"] .countdown-calendar-day,
+body[data-template="royal-xv"] .countdown-calendar-empty {
+  display: grid;
+  min-height: 25px;
+  place-items: center;
+}
+body[data-template="royal-xv"] .countdown-calendar-weekday {
+  color: #9a79b3;
+  font-size: 8px;
+  font-weight: 600;
+}
+body[data-template="royal-xv"] .countdown-calendar-day {
+  border-radius: 50%;
+  color: #75469C;
+  font-size: 9px;
+  font-variant-numeric: tabular-nums;
+}
+body[data-template="royal-xv"] .countdown-calendar-day.is-event-day {
+  position: relative;
+  overflow: visible;
+  border: 0;
+  background: transparent;
+}
+body[data-template="royal-xv"] .countdown-event-sun {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  animation: countdown-sun-float 2.8s ease-in-out infinite;
+  filter: drop-shadow(0 1px 2px rgba(117,70,156,.28));
+}
+body[data-template="royal-xv"] .countdown-event-sun::before {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: repeating-conic-gradient(from 2deg,#F3C84F 0deg 13deg,transparent 14deg 30deg);
+  content: '';
+  animation: countdown-sun-rays 18s linear infinite;
+}
+body[data-template="royal-xv"] .countdown-event-sun-face {
+  position: relative;
+  z-index: 1;
+  width: 16px;
+  height: 16px;
+  border: 1px solid #75469C;
+  border-radius: 50%;
+  background: radial-gradient(circle at 34% 26%,#fff3a9,#ffd54e 62%,#efa92d);
+  box-shadow: inset 0 1px 1px rgba(255,255,255,.8),0 1px 2px rgba(117,70,156,.2);
+}
+body[data-template="royal-xv"] .countdown-event-sun-eyes {
+  position: absolute;
+  top: 2px;
+  left: 50%;
+  color: #cf4f78;
+  font: normal 5px/1 var(--sans);
+  letter-spacing: .25px;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+body[data-template="royal-xv"] .countdown-event-sun-smile {
+  position: absolute;
+  bottom: 3px;
+  left: 50%;
+  width: 5px;
+  height: 3px;
+  border-bottom: 1px solid #75469C;
+  border-radius: 0 0 50% 50%;
+  transform: translateX(-50%);
+}
+body[data-template="royal-xv"] .countdown-event-day-number {
+  position: absolute;
+  z-index: 2;
+  right: -2px;
+  bottom: -1px;
+  display: grid;
+  width: 11px;
+  height: 11px;
+  place-items: center;
+  border: 1px solid #FFFAFF;
+  border-radius: 50%;
+  background: #75469C;
+  box-shadow: 0 1px 3px rgba(50,25,72,.25);
+  color: #FFFAFF;
+  font-size: 7px;
+  font-weight: 700;
+  line-height: 1;
+}
+@media (max-width: 520px) {
+  body[data-template="royal-xv"] .countdown-calendar-layout {
+    gap: 4px;
+  }
+  body[data-template="royal-xv"] .countdown-calendar-companion {
+    width: clamp(82px,25vw,118px);
+    height: clamp(122px,35vw,165px);
+  }
+  body[data-template="royal-xv"] .countdown-calendar {
+    flex-basis: min(250px,62vw);
+    padding: 12px 10px 13px;
+  }
+}
+@keyframes countdown-sun-rays {
+  to { transform: rotate(360deg); }
+}
+@keyframes countdown-sun-float {
+  0%,100% { transform: translateY(0) rotate(-4deg); }
+  50% { transform: translateY(-2px) rotate(4deg); }
 }

@@ -156,6 +156,21 @@
   text('[data-dress-label]', copy.dressLabel);
   text('[data-dress-code]', cfg.event.dressCode);
   text('[data-dress-note]', cfg.event.dressNote);
+  if (cfg.template === 'royal-xv') {
+    const dressNote = $('[data-dress-note]');
+    const colorHearts = document.createElement('span');
+    colorHearts.className = 'dress-code-color-hearts';
+    colorHearts.setAttribute('role', 'img');
+    colorHearts.setAttribute('aria-label', 'Colores que se deben evitar: lila y amarillo en todas sus tonalidades');
+    ['lilac-light', 'lavender', 'violet', 'yellow-light', 'yellow', 'gold'].forEach(color => {
+      const heart = document.createElement('span');
+      heart.className = `dress-code-color-heart is-${color}`;
+      heart.setAttribute('aria-hidden', 'true');
+      heart.textContent = '♥';
+      colorHearts.append(heart);
+    });
+    dressNote.insertAdjacentElement('afterend', colorHearts);
+  }
   text('[data-calendar-label]', copy.calendarLabel);
   text('[data-gallery-eyebrow]', copy.galleryEyebrow);
   text('[data-gallery-title]', copy.galleryTitle);
@@ -374,6 +389,77 @@
     window.setTimeout(() => { intro.hidden = true; }, introHideDelay);
     playMusic();
   });
+
+  function renderCountdownCalendar() {
+    const calendar = $('[data-event-calendar]');
+    if (!calendar || cfg.template !== 'royal-xv' || !validDate) return;
+
+    const dateParts = new Intl.DateTimeFormat('en-US', {
+      timeZone: cfg.event.timezone || 'America/Panama', year: 'numeric', month: 'numeric', day: 'numeric'
+    }).formatToParts(eventDate);
+    const parts = Object.fromEntries(dateParts.map(part => [part.type, part.value]));
+    const year = Number(parts.year);
+    const month = Number(parts.month);
+    const eventDay = Number(parts.day);
+    const monthDate = new Date(Date.UTC(year, month - 1, 1));
+    const rawMonthLabel = new Intl.DateTimeFormat('es', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(monthDate);
+    const monthLabel = `${rawMonthLabel.charAt(0).toLocaleUpperCase('es')}${rawMonthLabel.slice(1)}`;
+    text('[data-event-calendar-month]', monthLabel);
+
+    const grid = $('[data-event-calendar-grid]', calendar);
+    const weekdays = [
+      ['L', 'lunes'], ['M', 'martes'], ['X', 'miércoles'], ['J', 'jueves'],
+      ['V', 'viernes'], ['S', 'sábado'], ['D', 'domingo']
+    ];
+    weekdays.forEach(([label, name]) => {
+      const weekday = document.createElement('span');
+      weekday.className = 'countdown-calendar-weekday';
+      weekday.setAttribute('role', 'columnheader');
+      weekday.setAttribute('aria-label', name);
+      weekday.textContent = label;
+      grid.append(weekday);
+    });
+
+    const mondayFirstOffset = (monthDate.getUTCDay() + 6) % 7;
+    for (let index = 0; index < mondayFirstOffset; index++) {
+      const empty = document.createElement('span');
+      empty.className = 'countdown-calendar-empty';
+      empty.setAttribute('aria-hidden', 'true');
+      grid.append(empty);
+    }
+
+    const dayCount = new Date(Date.UTC(year, month, 0)).getUTCDate();
+    for (let day = 1; day <= dayCount; day++) {
+      const cell = document.createElement('span');
+      cell.className = day === eventDay ? 'countdown-calendar-day is-event-day' : 'countdown-calendar-day';
+      cell.setAttribute('role', 'gridcell');
+      if (day === eventDay) {
+        cell.setAttribute('aria-current', 'date');
+        cell.setAttribute('aria-label', `Día del evento: ${day} de ${monthLabel}`);
+        const sun = document.createElement('span');
+        sun.className = 'countdown-event-sun';
+        sun.setAttribute('aria-hidden', 'true');
+        const face = document.createElement('span');
+        face.className = 'countdown-event-sun-face';
+        const eyes = document.createElement('i');
+        eyes.className = 'countdown-event-sun-eyes';
+        eyes.textContent = '♥ ♥';
+        const smile = document.createElement('i');
+        smile.className = 'countdown-event-sun-smile';
+        face.append(eyes, smile);
+        sun.append(face);
+        const dayNumber = document.createElement('span');
+        dayNumber.className = 'countdown-event-day-number';
+        dayNumber.textContent = String(day);
+        cell.append(sun, dayNumber);
+      } else {
+        cell.textContent = String(day);
+      }
+      grid.append(cell);
+    }
+    $('[data-event-calendar-layout]').hidden = false;
+  }
+  renderCountdownCalendar();
 
   // Cuenta regresiva al instante absoluto definido con offset en config.js
   let countdownTimer;

@@ -187,7 +187,7 @@ window.INVITATION_PRESETS = {
       introButton: "Toca para abrir la invitación",
       cardTitle: "Mis quince años", heroEyebrow: "UNA NOCHE PARA SOÑAR", heroCaption: "MIS QUINCE AÑOS",
       welcomeEyebrow: "CON MUCHA ILUSIÓN", welcomeTitle: "Un sueño que", welcomeEmphasis: "quiero compartir",
-      welcomeMessage: "Acompáñame a celebrar esta etapa tan especial junto a mi familia y amistades.",
+      welcomeMessage: "Acompáñame a celebrar esta etapa tan especial junto a mi familia y amistades, en compañía de mis padres: el Sr. José Pinto y la Sra. Urbana Quiel.",
       storyEyebrow: "UN DÍA INOLVIDABLE", storyTitle: "Mi gran", storyEmphasis: "momento", storySignoff: "Con cariño,",
       detailsEyebrow: "RESERVA ESTA FECHA", detailsTitle: "La celebración", detailsEmphasis: "de mis XV",
       scheduleMapLabel: "VER UBICACIÓN", giftsEyebrow: "TU PRESENCIA ES MI MEJOR REGALO",
@@ -195,13 +195,14 @@ window.INVITATION_PRESETS = {
       rsvpEyebrow: "TE ESPERO PARA CELEBRAR", rsvpTitle: "¿Vienes a", rsvpEmphasis: "mis XV?",
       rsvpDeadlineLabel: "Confirma tu asistencia antes del", footerEyebrow: "CON CARIÑO"
     },
-    story: "Texto de historia de ejemplo: agrega aquí un mensaje personal de la quinceañera y su familia.",
+    story: "Con la bendición de Dios y el amor de mi familia, hoy celebro uno de los momentos más especiales de mi vida. Me encantaría que me acompañaras a vivir este día tan importante para mí.",
+    date: "2027-02-08T00:00:00-05:00", dateLabel: "Lunes, 8 de febrero de 2027", shortDate: "08 · II · 2027",
     schedule: [
-      { id: "ceremony", kind: "ceremony", label: "CEREMONIA", place: "Lugar de ceremonia (demo)", time: "Hora por confirmar", address: "Dirección de demostración", mapUrl: "" },
-      { id: "party", kind: "party", label: "FIESTA", place: "Salón de ejemplo", time: "Hora por confirmar", address: "Dirección de demostración", mapUrl: "" }
+      { id: "ceremony", kind: "ceremony", label: "CEREMONIA", place: "Ambroya", time: "Hora por confirmar", address: "Dirección de demostración", mapUrl: "" },
+      { id: "party", kind: "party", label: "FIESTA", place: "Ambroya", time: "Hora por confirmar", address: "Dirección de demostración", mapUrl: "" }
     ],
-    dressCode: { title: "Formal", note: "Indicaciones de vestimenta demostrativas." },
-    additionalInfo: [{ title: "Recepción", text: "Añade aquí detalles para las personas invitadas." }],
+    dressCode: { title: "Formal", note: "Por favor, evita vestir de lila o amarillo en cualquiera de sus tonalidades." },
+    additionalInfo: [],
     maxGuests: 2, giftsEnabled: true,
     images: {
       hero: { src: "assets/images/portada.jpeg", alt: "Fotografía de portada de la quinceañera" },
