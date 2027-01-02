@@ -103,7 +103,7 @@ function createPreset(data) {
     media: {
       images: data.images || {},
       gallery: data.gallery || [],
-      music: { mode: "file", file: "assets/music/audio1.mp3", volume: 0.16 }
+      music: { mode: "file", file: "assets/music/audio2.mp3", volume: 0.16 }
     },
     appearance: {
       colors: data.colors,
@@ -181,14 +181,14 @@ window.INVITATION_PRESETS = {
 
   quinceanera: createPreset({
     id: "quinceanera", label: "Quinceaños", visualTemplate: "royal-xv",
-    people: [{ name: "Nicole", role: "Quinceañera" }, { name: "Familia Pinto ", role: "Familia anfitriona" }],
-    hero: { primary: "Nicole", connector: "·", secondary: "Mis XV" }, signature: "Nicole", monogram: "XV", showPeopleRoles: true,
+    people: [{ name: "Ivanna Nicolle Pinto Quiel", role: "Quinceañera" }, { name: "Familia Pinto Quiel ", role: "Familia anfitriona" }],
+    hero: { primary: "", connector: "·", secondary: "Mis XV" }, signature: "Ivanna Nicolle Pinto Quiel", monogram: "XV", showPeopleRoles: true,
     copy: {
       introButton: "Toca para abrir la invitación",
-      cardTitle: "Mis quince años", heroEyebrow: "UNA NOCHE PARA SOÑAR", heroCaption: "MIS QUINCE AÑOS",
-      welcomeEyebrow: "CON MUCHA ILUSIÓN", welcomeTitle: "Un sueño que", welcomeEmphasis: "quiero compartir",
+      cardTitle: "Mis quince años", heroEyebrow: "UN DIA FAMILIAR", heroCaption: "MIS QUINCE AÑOS",
+      welcomeEyebrow: "CON MUCHA ALEGRIA", welcomeTitle: "", welcomeEmphasis: "",
       welcomeMessage: "Acompáñame a celebrar esta etapa tan especial junto a mi familia y amistades, en compañía de mis padres: el Sr. José Pinto y la Sra. Urbana Quiel.",
-      storyEyebrow: "UN DÍA INOLVIDABLE", storyTitle: "Mi gran", storyEmphasis: "momento", storySignoff: "Con cariño,",
+      storyEyebrow: "UN DÍA PARA RECORDAR", storyTitle: "", storyEmphasis: "", storySignoff: "Con cariño,",
       detailsEyebrow: "RESERVA ESTA FECHA", detailsTitle: "La celebración", detailsEmphasis: "de mis XV",
       scheduleMapLabel: "VER UBICACIÓN", giftsEyebrow: "TU PRESENCIA ES MI MEJOR REGALO",
       giftsTitle: "Si deseas tener", giftsEmphasis: "un detalle especial",
@@ -198,12 +198,12 @@ window.INVITATION_PRESETS = {
     story: "Con la bendición de Dios y el amor de mi familia, hoy celebro uno de los momentos más especiales de mi vida. Me encantaría que me acompañaras a vivir este día tan importante para mí.",
     date: "2027-02-08T00:00:00-05:00", dateLabel: "Lunes, 8 de febrero de 2027", shortDate: "08 · II · 2027",
     schedule: [
-      { id: "ceremony", kind: "ceremony", label: "CEREMONIA", place: "Ambroya", time: "Hora por confirmar", address: "Dirección de demostración", mapUrl: "" },
-      { id: "party", kind: "party", label: "FIESTA", place: "Ambroya", time: "Hora por confirmar", address: "Dirección de demostración", mapUrl: "" }
+      { id: "ceremony", kind: "ceremony", label: "LUGAR", place: "Ambroya", time: "De 8:00 am a 4:00 pm", address: "", mapUrl: "" },
+      { id: "party", kind: "party", label: "SUGERENCIA", place: "", time: "podras darte un chapuzon", address: "en el rio de Ambroya", mapUrl: "" }
     ],
-    dressCode: { title: "Formal", note: "Por favor, evita vestir de lila o amarillo en cualquiera de sus tonalidades." },
+    dressCode: { title: "", note: "Por favor, evita vestir de lila o amarillo en cualquiera de sus tonalidades." },
     additionalInfo: [],
-    maxGuests: 2, giftsEnabled: true,
+    maxGuests: 2, giftsEnabled: false,
     images: {
       hero: { src: "assets/images/portada.jpeg", alt: "Fotografía de portada de la quinceañera" },
       story: { src: "assets/images/historia.jpeg", alt: "Fotografía de la historia de la quinceañera" },

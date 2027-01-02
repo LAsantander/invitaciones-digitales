@@ -1751,3 +1751,26 @@ body[data-template="royal-xv"] .countdown-event-day-number {
   0%,100% { transform: translateY(0) rotate(-4deg); }
   50% { transform: translateY(-2px) rotate(4deg); }
 }
+
+/* Quita la moldura solo de la fotografía de historia de royal-xv. */
+body[data-template="royal-xv"] .story-frame {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+  transition: none;
+}
+body[data-template="royal-xv"] .story-frame::before,
+body[data-template="royal-xv"] .story-frame-ornaments { display: none; }
+body[data-template="royal-xv"] .story-photo,
+body[data-template="royal-xv"] .story-photo:hover {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  transform: none;
+  transition: none;
+}
+body[data-template="royal-xv"] .story-photo::before,
+body[data-template="royal-xv"] .story-photo::after { display: none; }
